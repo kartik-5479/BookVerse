@@ -88,7 +88,6 @@ Instantly discover a random book from the collection.
 - 📚 Reading History
 - ⭐ Book Reviews
 - ❤️ Wishlist
-- 🌙 Light/Dark Theme Toggle
 - 📈 Reading Analytics
 - 🤖 AI Chat Assistant
 
